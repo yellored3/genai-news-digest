@@ -1,0 +1,58 @@
+{
+    "period_start": "2026-11-27T00:00:00+09:00",
+    "period_end": "2026-11-30T00:00:00+09:00",
+    "generated_at": "2026-11-29",
+    "raw_collected": 1101,
+    "company_breakdown": {
+        "OpenAI": 414,
+        "Google": 113,
+        "Anthropic": 40,
+        "Meta": 6,
+        "국내": 4,
+        "기타": 524
+    },
+    "insights": [
+        {
+            "title": "오픈AI, 애플에 영업비밀 맞소송…'포스트 스마트폰' AI 기기 패권 전쟁 본격화",
+            "company": "OpenAI",
+            "importance": 3,
+            "role_tags": ["#영업기회", "#제품전략"],
+            "source": "https://www.newsis.com/view/NISX20261129_0003887755"
+        },
+        {
+            "title": "클로드 '연구 방해' 의혹에 앤트로픽 \"방해 아니다\"…AI 개발가속 능력은 일부 제한 인정",
+            "company": "Anthropic",
+            "importance": 2,
+            "role_tags": ["#제품전략"],
+            "source": "https://www.aitimes.com/news/articleView.html?idxno=217905"
+        },
+        {
+            "title": "클로드 코드, '사람 없이도' 일하는 자율 에이전트로 — 개발자는 코딩에서 감독으로",
+            "company": "Anthropic",
+            "importance": 2,
+            "role_tags": ["#제품전략", "#영업기회"],
+            "source": "https://www.wikitree.co.kr/articles/1178646"
+        },
+        {
+            "title": "AI가수 '머무르', 지상파 음악방송 1위 — 생성형 AI 콘텐츠의 주류 진입과 제도 공백",
+            "company": "복수",
+            "importance": 2,
+            "role_tags": ["#마케팅"],
+            "source": "https://www.wikitree.co.kr/articles/1178793"
+        },
+        {
+            "title": "가짜 '클로드 코드 스킬'로 윈도우 비밀번호 탈취 공격 확산…보안검사 3곳 모두 통과",
+            "company": "Anthropic",
+            "importance": 3,
+            "role_tags": ["#제품전략"],
+            "source": "https://www.wikitree.co.kr/articles/1178803"
+        },
+        {
+            "title": "앤트로픽 주가, 공모가 붕괴 이후 저가매수 유입…다음 변곡점은 12월 실적·지수 편입",
+            "company": "Anthropic",
+            "importance": 2,
+            "role_tags": ["#영업기회", "#제품전략"],
+            "source": "https://www.koreareport.co.kr/news/articleView.html?idxno=55241"
+        }
+    ]
+}
