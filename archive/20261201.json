@@ -1,0 +1,58 @@
+{
+    "period_start": "2026-11-30T00:00:00+09:00",
+    "period_end": "2026-12-01T00:00:00+09:00",
+    "generated_at": "2026-12-01",
+    "raw_collected": 792,
+    "company_breakdown": {
+        "OpenAI": 223,
+        "Google": 58,
+        "Anthropic": 23,
+        "Meta": 5,
+        "국내": 2,
+        "기타": 481
+    },
+    "insights": [
+        {
+            "title": "앤트로픽, 강원 동해 2.4GW AI캠퍼스 입주 추진 — '클라우드 3사 탈피' 첫 사례",
+            "company": "Anthropic",
+            "importance": 3,
+            "role_tags": ["#영업기회", "#제품전략"],
+            "source": "https://www.hankyung.com/article/2026113099451"
+        },
+        {
+            "title": "오픈AI-애플 소송전 후속 — \"전직원 재입사로 기밀 수집, 협력사엔 야간작업 압박\"",
+            "company": "OpenAI",
+            "importance": 3,
+            "role_tags": ["#영업기회", "#제품전략"],
+            "source": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719201"
+        },
+        {
+            "title": "구글 딥마인드 \"제미나이4 개발에 AI 참여\" — 재귀적 자기개선 공식화, AGI 경쟁 가속",
+            "company": "Google",
+            "importance": 3,
+            "role_tags": ["#제품전략"],
+            "source": "https://www.etnews.com/20261130000308"
+        },
+        {
+            "title": "KT, 경량 국내 AI모델 '믿:음 K 3.0 Pro' 공개 — 글로벌 평가서 Claude·Gemini 경량모델 앞서",
+            "company": "국내",
+            "importance": 2,
+            "role_tags": ["#제품전략", "#영업기회"],
+            "source": "http://www.inews24.com/view/2032095"
+        },
+        {
+            "title": "'AI 이용자보호법' 윤곽 공개 — 챗봇 과몰입 방지·에이전트 통제권 의무화, 공동규제 방식",
+            "company": "국내",
+            "importance": 2,
+            "role_tags": ["#제품전략"],
+            "source": "http://www.inews24.com/view/2032129"
+        },
+        {
+            "title": "AI 음악 저작권 등록 제도 진통 지속 — 음저협 회원 73% \"AI 활용 의향\", 허위등록엔 최대 3배 위약벌 추진",
+            "company": "복수",
+            "importance": 2,
+            "role_tags": ["#마케팅"],
+            "source": "https://www.sportsworldi.com/newsView/20261130517805"
+        }
+    ]
+}
