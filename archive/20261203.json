@@ -1,0 +1,72 @@
+{
+  "period_start": "2026-12-02T00:00:00+09:00",
+  "period_end": "2026-12-03T00:00:00+09:00",
+  "generated_at": "2026-12-03",
+  "raw_collected": 1010,
+  "company_breakdown": {
+    "OpenAI": 413,
+    "Google": 61,
+    "Anthropic": 40,
+    "Meta": 7,
+    "국내": 19,
+    "기타": 470
+  },
+  "insights": [
+    {
+      "title": "챗GPT, 게임 제치고 국내 앱 매출 1위 — 월 이용자 3000만·11월 매출 역대 최대",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#영업기회"],
+      "source": "https://www.m-i.kr/news/articleView.html?idxno=2026339"
+    },
+    {
+      "title": "오픈AI·AWS, 'GPT-6 사이버' 베드록 탑재 — 사이버보안 특화 AI로 기업시장 공략 확대",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.aitimes.kr/news/articleView.html?idxno=42986"
+    },
+    {
+      "title": "영국 AISI \"오픈AI 최신 모델, 사람 도움 없이 기업망 뚫었다\" — 5개월 만에 침투비용 급락",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "http://www.inews24.com/view/2033004"
+    },
+    {
+      "title": "美 8개 주 학부모, 구글 상대 집단소송 — \"학교서 제미나이 빼라\"",
+      "company": "Google",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218032"
+    },
+    {
+      "title": "애플, 오픈AI 영업비밀 소송 확대 — 104건→481건, 오픈AI 前 하드웨어 수장 정조준",
+      "company": "OpenAI",
+      "importance": 2,
+      "role_tags": ["#영업기회", "#제품전략"],
+      "source": "https://www.lawtv.kr/news/articleView.html?idxno=61588"
+    },
+    {
+      "title": "앤트로픽, 애플워치용 '클로드' 출시 — 오픈AI 자체 기기보다 앞서 웨어러블 선점",
+      "company": "Anthropic",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218031"
+    },
+    {
+      "title": "야놀자클라우드솔루션, 호텔 시스템에 클로드·챗GPT 연동 — 'YCS API'·MCP 모듈 출시",
+      "company": "국내",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.viva100.com/article/20261202500987"
+    },
+    {
+      "title": "클로드 채팅창에 \"본사 폭파\" 썼다가 FBI까지 — 국경 넘은 AI 챗봇 위협 대응 사례",
+      "company": "Anthropic",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.news1.kr/local/gyeonggi/6374012"
+    }
+  ]
+}
