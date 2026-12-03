@@ -1,0 +1,58 @@
+{
+  "period_start": "2026-12-03T00:00:00+09:00",
+  "period_end": "2026-12-04T00:00:00+09:00",
+  "generated_at": "2026-12-04",
+  "raw_collected": 1071,
+  "company_breakdown": {
+    "OpenAI": 416,
+    "Google": 67,
+    "Anthropic": 35,
+    "Meta": 5,
+    "국내": 5,
+    "기타": 543
+  },
+  "insights": [
+    {
+      "title": "오픈AI '닷츠' 에이전트 문턱 낮춰 — 월 20달러로 확대, 무신사·G마켓·올리브영 등 국내 8개사와 연동",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.fnnews.com/news/202612031812565951"
+    },
+    {
+      "title": "구글, 음성응답 0.39초 '제미나이4 라이브' 공개 — 삼성 AI안경 탑재로 하드웨어까지 확장",
+      "company": "Google",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.etnews.com/20261203000512"
+    },
+    {
+      "title": "오픈AI·구글·앤트로픽 등 8개사, 양자내성암호 전환 공동촉구 — \"AI가 암호 깼다\"는 과장, 실제는 예방 조치",
+      "company": "Anthropic",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.itdaily.kr/news/articleView.html?idxno=243450"
+    },
+    {
+      "title": "엔비디아 중심 AI반도체 구도에 균열 신호 — 메타, 구글 TPU 5년 임차 협상 + 중국은 딥시크·화웨이로 독자 생태계",
+      "company": "Meta",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.joongangenews.com/news/articleView.html?idxno=568415"
+    },
+    {
+      "title": "국내 AI 에이전트 앱 '피클', 제미나이 제치고 설치순위 3위 — 플랫폼은 \"빗장\"으로 대응",
+      "company": "Google",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.kmib.co.kr/article/20261203501930"
+    },
+    {
+      "title": "AWS·앤트로픽, 기업 자체 데이터센터서 클로드 구동 — 온프레미스 추론 첫 사례로 금융·공공 정조준",
+      "company": "Anthropic",
+      "importance": 2,
+      "role_tags": ["#영업기회", "#제품전략"],
+      "source": "https://www.joongangenews.com/news/articleView.html?idxno=568391"
+    }
+  ]
+}
