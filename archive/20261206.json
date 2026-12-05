@@ -1,0 +1,58 @@
+{
+  "period_start": "2026-12-04T00:00:00+09:00",
+  "period_end": "2026-12-06T00:00:00+09:00",
+  "generated_at": "2026-12-06",
+  "raw_collected": 1217,
+  "company_breakdown": {
+    "OpenAI": 491,
+    "Google": 72,
+    "Anthropic": 61,
+    "Meta": 6,
+    "국내": 6,
+    "기타": 581
+  },
+  "insights": [
+    {
+      "title": "오픈AI, IPO 앞두고 '이용자' 대신 '매출' 올인 — 목표 20% 밑돌자 나스닥·코스피 동반 급락",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.edaily.co.kr/News/Read?newsId=01203766645675568&mediaCodeNo=257"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 조기 편입에 역주행 랠리 — 시총 1조6840억달러로 테슬라 추월",
+      "company": "Anthropic",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=850079"
+    },
+    {
+      "title": "비트코인 하루 14% 급락 — '양자내성암호 전환' 공동성명 이후 암호자산 시장까지 흔들려",
+      "company": "Anthropic",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.thepublic.kr/news/articleView.html?idxno=329938"
+    },
+    {
+      "title": "세일즈포스·오픈AI, '챗GPT포스' 공개 — 챗GPT 안에서 CRM 업무 통째로 처리",
+      "company": "OpenAI",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890600"
+    },
+    {
+      "title": "AI 비서 '피클' 대 플랫폼 전면전 격화 — 코레일·카카오·통신3사·네이버·쿠팡 줄줄이 접근 차단",
+      "company": "Google",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.mhns.co.kr/news/articleView.html?idxno=771676"
+    },
+    {
+      "title": "엔비디아 CEO, 美 의회서 中 밀수 첫 인정 — 사생활 스캔들까지 겹쳐 신뢰 리스크 부각",
+      "company": "기타",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.mediawatch.kr/news/article.html?no=262004"
+    }
+  ]
+}
