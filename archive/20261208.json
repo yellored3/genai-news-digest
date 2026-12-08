@@ -1,0 +1,93 @@
+{
+  "period_start": "2026-12-08T00:00:00+09:00",
+  "period_end": "2026-12-09T00:00:00+09:00",
+  "generated_at": "2026-12-08",
+  "raw_collected": 1025,
+  "company_breakdown": {
+    "OpenAI": 339,
+    "Google": 74,
+    "Anthropic": 30,
+    "Meta": 15,
+    "국내": 9,
+    "기타": 558
+  },
+  "insights": [
+    {
+      "title": "챗GPT 관련 안전사고·소송 2건 동시 부각 — 총격 사건 신고 묵살 + 복약감량 사망",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://biz.heraldcorp.com/article/10962894?ref=naver"
+    },
+    {
+      "title": "구글, 제미나이4 API 가격 2배 인상",
+      "company": "Google",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218203"
+    },
+    {
+      "title": "생성형AI 활용 시험 부정행위 파문 확산 — '세무냥이'부터 대학 논술까지",
+      "company": "기타",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.newsis.com/view/NISX20261208_0003900891"
+    },
+    {
+      "title": "SAP 공급망 보안사고, '클로드 코드' 실행환경까지 겨냥 — LG엔솔 셧다운과 연관성 주목",
+      "company": "Anthropic",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262051"
+    },
+    {
+      "title": "젠슨 황, 中정부와 비밀 합의 — '딥시크 AI' 성장의 우회로로 지목",
+      "company": "기타",
+      "importance": 3,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.sedaily.com/article/20124323?ref=naver"
+    },
+    {
+      "title": "엔비디아·MS·오픈AI, AI 에이전트 상호운용 표준화 동맹 — 노션도 참여",
+      "company": "OpenAI",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.techm.kr/news/articleView.html?idxno=158170"
+    },
+    {
+      "title": "SKT, 국산 NPU '리벨서버' 40대 도입 — 소버린 AI 추론 인프라 실전 투입",
+      "company": "국내",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081516145210466"
+    },
+    {
+      "title": "빅테크 개인 AI 에이전트·웨어러블 경쟁 심화 — 메타 '뮤즈' EU 출시, 삼성 AI글라스 반격",
+      "company": "Meta",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#제품전략"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218231"
+    },
+    {
+      "title": "앤트로픽, 상장 후 리스크 두 갈래 — 저작권 합의금 지급 시작 vs 나스닥100 편입 제동",
+      "company": "Anthropic",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=850871"
+    },
+    {
+      "title": "메가존클라우드-아티큘레이트, 기업용 AI 에이전트 국내 총판 계약",
+      "company": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.ddaily.co.kr/page/view/2026120816295775521"
+    },
+    {
+      "title": "KAIST, AI 판단 경로 역추적 기술 개발 — 해석가능성 연구 NeurIPS 채택",
+      "company": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://news.unn.net/news/articleView.html?idxno=602132"
+    }
+  ]
+}
