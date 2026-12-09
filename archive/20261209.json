@@ -1,0 +1,124 @@
+{
+  "period_start": "2026-12-09T00:00:00+09:00",
+  "period_end": "2026-12-10T00:00:00+09:00",
+  "generated_at": "2026-12-09",
+  "raw_collected": 1179,
+  "company_breakdown": {
+    "OpenAI": 333,
+    "Google": 235,
+    "국내": 66,
+    "Anthropic": 48,
+    "Meta": 7,
+    "기타": 490
+  },
+  "insights": [
+    {
+      "title": "삼성·구글·젠틀몬스터 'AI 안경' 국내 출시 — 메타 독주 시장에 도전장",
+      "company": "Google",
+      "importance": 3,
+      "role_tags": [
+        "#마케팅",
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://zdnet.co.kr/view/?no=20261208162054"
+    },
+    {
+      "title": "오픈AI·앤트로픽, 토큰 사용 점유율 중국 오픈웨이트 모델에 역전당해 — 80%→20%대",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885264&plink=ORI&cooper=NAVER"
+    },
+    {
+      "title": "美 CIA, 오픈AI·앤트로픽·구글·메타·xAI 등 AI 빅테크와 정보 공유",
+      "company": "기타",
+      "importance": 3,
+      "role_tags": [
+        "#영업기회"
+      ],
+      "source": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885223&plink=ORI&cooper=NAVER"
+    },
+    {
+      "title": "앤트로픽, 클로드의 암호 해독 연구 금지 — NSA발 압박에 선제적 보안정책 강화",
+      "company": "Anthropic",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략"
+      ],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=850881"
+    },
+    {
+      "title": "챗GPT 캐나다 총기난사 사건, 유족이 오픈AI 상대 정식 소장 제출 — MS도 법제화 촉구",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략"
+      ],
+      "source": "https://biz.heraldcorp.com/article/10964018?ref=naver"
+    },
+    {
+      "title": "구글 '나노바나나 3' 공개 — AI 이미지 경쟁, '생성'에서 '편집'으로",
+      "company": "Google",
+      "importance": 2,
+      "role_tags": [
+        "#마케팅",
+        "#제품전략"
+      ],
+      "source": "https://www.sisajournal-e.com/news/articleView.html?idxno=425670"
+    },
+    {
+      "title": "오픈AI, 신임 한국 대표에 정기현 선임 — 소비자·기업 사업 분리 체제로 재편",
+      "company": "OpenAI",
+      "importance": 2,
+      "role_tags": [
+        "#마케팅",
+        "#영업기회"
+      ],
+      "source": "https://www.bloter.net/news/articleView.html?idxno=680814"
+    },
+    {
+      "title": "EU, 클라우드 빅테크(AWS·MS)에 DMA 게이트키퍼 첫 지정 — 빅테크 규제, 클라우드로 확장",
+      "company": "기타",
+      "importance": 2,
+      "role_tags": [
+        "#영업기회",
+        "#제품전략"
+      ],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218266"
+    },
+    {
+      "title": "최종현학술원 \"한국 AI반도체, 선수는 있지만 팀이 없다\" — 칩에서 시스템으로 전환 제언",
+      "company": "기타",
+      "importance": 2,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.aitimes.kr/news/articleView.html?idxno=43120"
+    },
+    {
+      "title": "네이버 이해진 의장, AI 팩토리·사우디 사업 \"실행 단계\" 강조",
+      "company": "국내",
+      "importance": 2,
+      "role_tags": [
+        "#영업기회",
+        "#제품전략"
+      ],
+      "source": "https://www.ddaily.co.kr/page/view/2026120916570680586"
+    },
+    {
+      "title": "업스테이지 '솔라 미니 4.5' — 34B 소형모델, GPU 1장으로 글로벌 최상위권",
+      "company": "국내",
+      "importance": 2,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.etnews.com/20261209000229"
+    }
+  ]
+}
