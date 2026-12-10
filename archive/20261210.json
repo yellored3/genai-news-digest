@@ -1,0 +1,87 @@
+{
+  "period_start": "2026-12-10T00:00:00+09:00",
+  "period_end": "2026-12-11T00:00:00+09:00",
+  "generated_at": "2026-12-10",
+  "raw_collected": 1099,
+  "company_breakdown": {
+    "OpenAI": 392,
+    "Google": 115,
+    "Anthropic": 23,
+    "Meta": 12,
+    "국내": 4,
+    "기타": 553
+  },
+  "insights": [
+    {
+      "title": "메타 '뮤즈' 한국 상륙 — AI 에이전트 쇼핑전쟁 4파전, 연말 5파전 예고",
+      "company": "Meta",
+      "importance": 3,
+      "role_tags": [
+        "#마케팅",
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.betanews.net/article/view/beta202612100095"
+    },
+    {
+      "title": "구글, 기업용 '제미나이 에이전트' 글로벌 출시 — 경쟁 모델까지 품는 개방전략",
+      "company": "Google",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.wikitree.co.kr/articles/1181907"
+    },
+    {
+      "title": "'인텔리전트 아이웨어' 오픈런 — 메타 독주 AI안경 시장, 삼성·구글 참전 이틀째",
+      "company": "Google",
+      "importance": 2,
+      "role_tags": [
+        "#마케팅",
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.ddaily.co.kr/page/view/2026121014465806802"
+    },
+    {
+      "title": "오픈AI, 챗GPT 유해대화 조기개입 안전조치 도입 — 총기난사 소송 하루 뒤 공식 대응",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략"
+      ],
+      "source": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546753"
+    },
+    {
+      "title": "오픈AI, 챗GPT 첫 환경영향 보고서 공개 — \"평균만 보면 실제 부담이 가려진다\"",
+      "company": "OpenAI",
+      "importance": 2,
+      "role_tags": [
+        "#마케팅",
+        "#제품전략"
+      ],
+      "source": "https://www.jnilbo.com/news/articleView.html?idxno=90000092045"
+    },
+    {
+      "title": "AI에 경영 맡겼더니 '분식회계' — 모델별 윤리 차이가 드러난 일본 실험",
+      "company": "기타",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://view.asiae.co.kr/article/2026121019120137486"
+    },
+    {
+      "title": "앤트로픽, 영향력 확대 속 거세지는 견제 — 타임 '올해의 인물' vs 지수편입 연기·로봇 보안채용",
+      "company": "Anthropic",
+      "importance": 2,
+      "role_tags": [
+        "#영업기회",
+        "#제품전략"
+      ],
+      "source": "https://www.sedaily.com/article/20124952?ref=naver"
+    }
+  ]
+}
