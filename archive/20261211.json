@@ -1,0 +1,58 @@
+{
+  "period_start": "2026-12-11T00:00:00+09:00",
+  "period_end": "2026-12-12T00:00:00+09:00",
+  "generated_at": "2026-12-11",
+  "raw_collected": 959,
+  "company_breakdown": {
+    "OpenAI": 257,
+    "Google": 121,
+    "Anthropic": 46,
+    "Meta": 14,
+    "국내": 5,
+    "기타": 516
+  },
+  "insights": [
+    {
+      "title": "앤트로픽 '클로드 듀엣' 한국 포함 150개국 출시 — AI 비서 전쟁, 업무형 vs 일상형으로 갈린다",
+      "company": "Anthropic",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.ddaily.co.kr/page/view/2026121116284277147"
+    },
+    {
+      "title": "앤트로픽, AI 재앙적 위험 '낮음→불확실' 전격 상향…아모데이 \"젠슨 황·저커버그는 AI를 모른다\"",
+      "company": "Anthropic",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.joongangenews.com/news/articleView.html?idxno=570586"
+    },
+    {
+      "title": "코스피 5.36% 급락·올해 65번째 사이드카 — \"AI 버블\" 경고, 데이터센터 공사 중단으로 현실화",
+      "company": "기타",
+      "importance": 3,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.news2day.co.kr/article/20261211500258"
+    },
+    {
+      "title": "구글 14년차 엔지니어, 자율무기 AI 개발 항의 공개 사직 — \"2018년 약속, 지난해 조용히 삭제\"",
+      "company": "Google",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722055"
+    },
+    {
+      "title": "삼성×젠틀몬스터 AI안경, 뉴욕 800평 매장으로 美 공략 확대 — 국내 오픈런 열기, 해외로 번진다",
+      "company": "Google",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110141&t=NN"
+    },
+    {
+      "title": "기업용 AI 에이전트, 구글 단독 질주에서 구글·MS·아마존 3파전으로",
+      "company": "Google",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.widedaily.com/news/articleView.html?idxno=306217"
+    }
+  ]
+}
