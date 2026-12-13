@@ -1,0 +1,51 @@
+{
+  "period_start": "2026-12-11T00:00:00+09:00",
+  "period_end": "2026-12-14T00:00:00+09:00",
+  "generated_at": "2026-12-14",
+  "raw_collected": 1281,
+  "company_breakdown": {
+    "OpenAI": 574,
+    "Google": 182,
+    "Anthropic": 70,
+    "Meta": 6,
+    "국내": 26,
+    "기타": 423
+  },
+  "insights": [
+    {
+      "title": "오픈AI, 기업용 매출 42% 미달에도 'IPO 베팅' — 아스트라 호평 뒤에 숨은 재무 압박",
+      "company": "OpenAI",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=113982"
+    },
+    {
+      "title": "AI 안경 출하량 반년 만에 127%↑, 중국은 306%로 더 가파르다 — 메타 독주 속 샤오미 추격",
+      "company": "Google",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.ddaily.co.kr/page/view/2026121311005357757"
+    },
+    {
+      "title": "한국은행 \"국내 AI, 수출의 98%·영업이익의 91%가 반도체\" — 응용 부문은 자금난",
+      "company": "국내",
+      "importance": 2,
+      "role_tags": ["#영업기회", "#제품전략"],
+      "source": "https://www.news1.kr/economy/trend/6383868"
+    },
+    {
+      "title": "엔비디아는 사상 최대 실적인데, AI 데이터센터 자금줄은 말라간다",
+      "company": "기타",
+      "importance": 3,
+      "role_tags": ["#영업기회", "#제품전략"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=851516"
+    },
+    {
+      "title": "넥슨, 메이플스토리 월드에 대화형 AI 창작 에이전트 '휙' 투입 — \"버튼 한 번 생성\"은 배제",
+      "company": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=851412"
+    }
+  ]
+}
