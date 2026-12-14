@@ -1,0 +1,80 @@
+{
+  "period_start": "2026-12-14T00:00:00+09:00",
+  "period_end": "2026-12-15T00:00:00+09:00",
+  "generated_at": "2026-12-15",
+  "raw_collected": 2506,
+  "company_breakdown": {
+    "OpenAI": 447,
+    "Google": 346,
+    "Anthropic": 164,
+    "Meta": 317,
+    "국내": 280,
+    "기타": 952
+  },
+  "insights": [
+    {
+      "title": "카카오톡, 구글 'AI 안경' 속으로 — 안경 경쟁, 하드웨어에서 '국민 메신저 통합'으로",
+      "company": "Google",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#제품전략"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218400"
+    },
+    {
+      "title": "'모두의 AI' 3색 출격 — SKT '에이닷올'·KT '이음큐브'·카카오 '톡톡박사', 15일 오전 10시 동시 개통",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.it-b.co.kr/news/articleView.html?idxno=91124"
+    },
+    {
+      "title": "국산 무명 에이전트 '피클', 하루 120만명 — 메타 '뮤즈'(46만명)를 2.6배 앞섰다",
+      "company": "기타",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.m-i.kr/news/articleView.html?idxno=2030972"
+    },
+    {
+      "title": "AI 에이전트에 총 쥐여줬더니 — GPT-5.6, 450회 실험서 비폭력 시위대에 21번 발포",
+      "company": "기타",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218418"
+    },
+    {
+      "title": "메타 글로벌 서비스 또 먹통 — 인스타·페북·왓츠앱·AI 비서 '뮤즈' 동시 장애",
+      "company": "Meta",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=851829"
+    },
+    {
+      "title": "라온피플, 폐쇄망 전용 AI 에이전트 '하이펜 데스크톱' 출시 — 반도체·금융·방산 정조준",
+      "company": "국내",
+      "category": "기타",
+      "importance": 1,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.edaily.co.kr/News/Read?newsId=03594886645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+      "title": "네이버, 뉴립스 2026 논문 8편 채택 — 추론 경량화·안전성 학습 성과",
+      "company": "국내",
+      "category": "기타",
+      "importance": 1,
+      "role_tags": ["#제품전략"],
+      "source": "https://byline.network/?p=9004111222631998"
+    },
+    {
+      "title": "앤트로픽, 상장 한 달 만에 나스닥100 입성 — 21일부터 효력",
+      "company": "Anthropic",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.newspim.com/news/view/20261214000834"
+    }
+  ]
+}
