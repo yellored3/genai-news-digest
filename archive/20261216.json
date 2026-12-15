@@ -1,0 +1,80 @@
+{
+  "period_start": "2026-12-15T00:00:00+09:00",
+  "period_end": "2026-12-16T00:00:00+09:00",
+  "generated_at": "2026-12-16",
+  "raw_collected": 3014,
+  "company_breakdown": {
+    "OpenAI": 586,
+    "Google": 390,
+    "Anthropic": 262,
+    "Meta": 218,
+    "국내": 185,
+    "기타": 1373
+  },
+  "insights": [
+    {
+      "title": "정부 '모두의 AI' 전국 동시 개통 — AI 비서 경쟁, 민간 3파전에서 '국가 인프라' 변수로",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=852150"
+    },
+    {
+      "title": "오픈AI '스카이다이브' 공개 — AI 경쟁, '말로 묻는 비서'에서 '화면 보고 대신 조작하는 손'으로",
+      "company": "OpenAI",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.khan.co.kr/article/202612152024005"
+    },
+    {
+      "title": "구글, 개인·기업용 '제미나이 에이전트' 동시 공개 — AI 비서 경쟁, '질문에 답하기'에서 '심부름 대행'으로",
+      "company": "Google",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.wikitree.co.kr/articles/1183459"
+    },
+    {
+      "title": "메타 '뮤즈', 카카오페이 결제 연동 추진 — AI 쇼핑 경쟁, '상품 추천'에서 '대화 속 결제'로",
+      "company": "Meta",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#영업기회"],
+      "source": "https://zdnet.co.kr/view/?no=20261215172102"
+    },
+    {
+      "title": "中 딥시크, 화웨이 칩으로 공동훈련한 신형 모델 공개 — 美 수출규제 속 '탈엔비디아' 실험 본궤도로",
+      "company": "기타",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.mt.co.kr/world/2026/12/15/2026121520140565348"
+    },
+    {
+      "title": "삼성SDS·SK AX, 앤트로픽 클로드 공식 리셀러 참여 — 국내 AI 공급, '직접판매'에서 'SI사 유통망'으로",
+      "company": "Anthropic",
+      "category": "서비스출범·이용·가격",
+      "importance": 2,
+      "role_tags": ["#영업기회", "#제품전략"],
+      "source": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2416905"
+    },
+    {
+      "title": "SK하이닉스, '통합 AI 메모리 플랫폼' 비전 제시 — 메모리 경쟁, '집적도'에서 '용도별 맞춤 설계'로",
+      "company": "기타",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151645164700435"
+    },
+    {
+      "title": "앤트로픽 상장 후 오픈AI 비상장주 거래 급랭 — 매도가 매수의 30배, 조달 목표도 축소",
+      "company": "OpenAI",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://biz.heraldcorp.com/article/10970010?ref=naver"
+    }
+  ]
+}
