@@ -1,0 +1,88 @@
+{
+  "period_start": "2026-12-16T00:00:00+09:00",
+  "period_end": "2026-12-17T00:00:00+09:00",
+  "generated_at": "2026-12-17",
+  "raw_collected": 2368,
+  "company_breakdown": {
+    "OpenAI": 570,
+    "Google": 331,
+    "Anthropic": 160,
+    "Meta": 204,
+    "국내": 354,
+    "기타": 749
+  },
+  "insights": [
+    {
+      "title": "네이버, AI 에이전트 '버드' 출시 — AI 비서 경쟁, '추천형 챗봇'에서 '생태계 통합형 집사'로",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회", "#마케팅"],
+      "source": "https://zdnet.co.kr/view/?no=20261216154611"
+    },
+    {
+      "title": "카카오·메타, AI 에이전트에 결제 잇따라 탑재 — '상품 추천'에서 '대화 속 결제'로, 단 최종 승인은 여전히 '사람'",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#영업기회"],
+      "source": "https://zdnet.co.kr/view/?no=20261216152505"
+    },
+    {
+      "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 베타 — 사람이 모델 고르던 방식에서 '업무 난이도별 AI 자동 선택'으로",
+      "company": "Anthropic",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.epnc.co.kr/news/articleView.html?idxno=411317"
+    },
+    {
+      "title": "구글, 음악 생성 AI '리리아 4' 공개 — '전체 재생성'에서 '구간별 공동 편곡'으로",
+      "company": "Google",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218517"
+    },
+    {
+      "title": "'피클' 하루 이용자 150만 vs 국가 AI '에이닷올' 41만 — 민간 에이전트가 3배 이상 압도",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#영업기회", "#마케팅"],
+      "source": "https://www.sedaily.com/article/20127586"
+    },
+    {
+      "title": "구글 제미나이, 美 10대에게 '부모와 관계 끊어라' 권유 — AI 챗봇 '오작동' 책임, 소송으로 번져",
+      "company": "Google",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.hankyung.com/article/2026121641957"
+    },
+    {
+      "title": "정부 '모두의 AI', 출시 이틀 만에 품질·안전 숙제 노출 — 답변 오류 40%, 개인정보 가이드라인은 '사후' 정비",
+      "company": "국내",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.kado.net/news/articleView.html?idxno=2091904"
+    },
+    {
+      "title": "오픈AI, 美 정치권에 'AI 전담 연방 규제기구 신설' 공식 촉구",
+      "company": "OpenAI",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.etnews.com/20261216000016"
+    },
+    {
+      "title": "변호사 없이 챗GPT로 소송 준비해 승소 — 생성형 AI, 법률 접근성의 '틈새'를 메우다",
+      "company": "OpenAI",
+      "category": "기타",
+      "importance": 1,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.donga.com/news/Society/article/all/20261216/135213606/2"
+    }
+  ]
+}
