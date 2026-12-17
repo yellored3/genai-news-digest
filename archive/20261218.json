@@ -1,0 +1,104 @@
+{
+  "period_start": "2026-12-17T00:00:00+09:00",
+  "period_end": "2026-12-18T00:00:00+09:00",
+  "generated_at": "2026-12-18",
+  "raw_collected": 2761,
+  "company_breakdown": {
+    "OpenAI": 605,
+    "Google": 361,
+    "Anthropic": 173,
+    "Meta": 187,
+    "국내": 73,
+    "기타": 1362
+  },
+  "insights": [
+    {
+      "title": "구글, 보안 특화 AI '제미나이 티타늄' 공개 — AI 보안 경쟁, '방어'에서 '선제 탐지'로",
+      "company": "Google",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.cnet.co.kr/view/?no=20261217225645"
+    },
+    {
+      "title": "카카오 AI 에이전트, '카나나 스페이스'에서 '하츠'로 — 국내 AI 비서 경쟁, 이름부터 짧고 친근하게",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#제품전략"],
+      "source": "https://www.businesspost.co.kr/BP?command=article_view&num=454731"
+    },
+    {
+      "title": "네이버, AI 에이전트 '버드' 출시 — 피클·뮤즈 난전 속 증권가 \"흥행이 주가 관건\"",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.sedaily.com/article/20127816?ref=naver"
+    },
+    {
+      "title": "오픈AI, 한국 보안인재 1000명 양성 '코리아 사이버 액션 플랜 2.0' — AI 보안 경쟁, '방어자의 시간' 싸움으로",
+      "company": "OpenAI",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.kmib.co.kr/article/20261217501420"
+    },
+    {
+      "title": "구글, 아동 AI 강제 적용으로 1.4조원 벌금 — 역대 최대 COPPA 제재, AI 안전장치 기본값 논쟁 재점화",
+      "company": "Google",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.sedaily.com/article/20127983?ref=naver"
+    },
+    {
+      "title": "4대 시중은행 모두 해킹 — AI로 고도화된 공격에 금융권 비상",
+      "company": "기타",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.livebiz.today/news/articleView.html?idxno=207777"
+    },
+    {
+      "title": "KT 스튜디오지니, 구글과 AI 영화·드라마 제작 협력 — 숏폼 이어 장편까지 AI 제작 확장",
+      "company": "Google",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://biz.heraldcorp.com/article/10972392?ref=naver"
+    },
+    {
+      "title": "美 기업들, AI로 '조용한 채용 동결' — 드러나지 않는 고용 충격",
+      "company": "기타",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.ytn.co.kr/_ln/0104_202612170736339505"
+    },
+    {
+      "title": "오세훈 \"모두의 AI, 권력 굴종 용납 못해\" — 공공 AI 중립성 논란 점화",
+      "company": "국내",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.etnews.com/20261217000437"
+    },
+    {
+      "title": "美 4개 주, 오픈AI·구글·메타 등 9곳 제소 — \"안전성 입증 전까지 고위험 AI 개발 금지하라\"",
+      "company": "OpenAI",
+      "category": "재무·법무",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218541"
+    },
+    {
+      "title": "오픈AI, 내년 2월말 IPO 서류 공개 검토 — 앤트로픽 상장 훈풍 타고 봄 상장 시동",
+      "company": "OpenAI",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=852574"
+    }
+  ]
+}
