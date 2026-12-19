@@ -1,0 +1,88 @@
+{
+  "period_start": "2026-12-18T00:00:00+09:00",
+  "period_end": "2026-12-20T00:00:00+09:00",
+  "generated_at": "2026-12-20",
+  "raw_collected": 3137,
+  "company_breakdown": {
+    "OpenAI": 542,
+    "Google": 366,
+    "Anthropic": 276,
+    "Meta": 268,
+    "국내": 43,
+    "기타": 1642
+  },
+  "insights": [
+    {
+      "title": "구글, 경량 모델 '제미나이 헬륨' 출시 — AI 모델 경쟁, '최고 성능'에서 '같은 값에 더 적은 토큰'으로",
+      "company": "Google",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.ddaily.co.kr/page/view/2026121907171036208"
+    },
+    {
+      "title": "앤트로픽, '클로드로 로그인' 22개 앱 동시 지원 — AI 경쟁, '챗봇 사용'에서 '신원 플랫폼'으로",
+      "company": "Anthropic",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.wikitree.co.kr/articles/1184243"
+    },
+    {
+      "title": "오픈AI, '스카이다이브' 윈도우로 확대 + 애플워치서 '닷츠' 음성통화 — AI 비서 전선, PC·손목으로 확대",
+      "company": "OpenAI",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218643"
+    },
+    {
+      "title": "'모두의 AI' 출시 사흘 만에 다운로드 120만 — 민간 '피클'과 연동도 검토, 국가 AI '배포'에서 '개방'으로",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.ddaily.co.kr/page/view/2026121813515784786"
+    },
+    {
+      "title": "네이버 '버드', 출시 직후 앱마켓 상위권 + 'AI 진짜 리뷰' 예고 — AI 비서 전쟁, '다운로드 1위'에서 '실사용 신뢰'로",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.hankyung.com/article/202612188904i"
+    },
+    {
+      "title": "GPT-6.3 '아스트라'로 키보드 소리에서 지워진 글자 복원 — 암호 공격 알고리즘 발견 논란까지 겹쳐",
+      "company": "OpenAI",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.ajunews.com/view/20261218145252090"
+    },
+    {
+      "title": "메타 '뮤즈', '광고와 분리' 약속 뒤집고 대화 요약 광고 활용 추진 + 가입 시 6개 항목 일괄 동의",
+      "company": "Meta",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.wikitree.co.kr/articles/1184637"
+    },
+    {
+      "title": "앤트로픽, 클로드가 찾은 생물학 가설 270건 공개 — 검증 지원에 1억달러",
+      "company": "Anthropic",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=852727"
+    },
+    {
+      "title": "앤트로픽, 상장 한 달 만에 락업 해제 — 2조달러 밸류 확률 하루새 24%p 뛴 53%",
+      "company": "Anthropic",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "http://coinreaders.com/279611"
+    }
+  ]
+}
