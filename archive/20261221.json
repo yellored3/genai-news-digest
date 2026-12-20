@@ -1,0 +1,88 @@
+{
+  "period_start": "2026-12-18T00:00:00+09:00",
+  "period_end": "2026-12-21T00:00:00+09:00",
+  "generated_at": "2026-12-21",
+  "raw_collected": 3312,
+  "company_breakdown": {
+    "OpenAI": 632,
+    "Google": 409,
+    "Anthropic": 281,
+    "Meta": 321,
+    "국내": 66,
+    "기타": 1603
+  },
+  "insights": [
+    {
+      "title": "메타, 로컬 구동 오픈모델 '뮤즈 글리머 1.5' 공개 — AI 모델 경쟁, '클라우드 중심'에서 '내 PC 한 대로'",
+      "company": "Meta",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.dt.co.kr/article/12101447?ref=naver"
+    },
+    {
+      "title": "삼성 갤럭시 원UI 베타 코드에 '피클' 등장 — AI 비서 경쟁, '자체 개발'에서 '멀티 에이전트 허브'로 (공식 확인 전)",
+      "company": "기타",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#제품전략"],
+      "source": "https://www.edaily.co.kr/News/Read?newsId=01564566645680488&mediaCodeNo=257"
+    },
+    {
+      "title": "'모두의 AI' 출시 일주일, 다운로드보다 '불만'이 커졌다 — 국가 AI, '접속자 수'에서 '답변 품질'로 평가 기준 이동",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.sidae.com/article/2026121910050196715"
+    },
+    {
+      "title": "로빈후드, AI 에이전트에 주식·코인 주문권까지 — '챗GPT·뮤즈는 승인 필수' vs '그록은 승인 없이 자동매매'",
+      "company": "기타",
+      "category": "서비스출범·이용·가격",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.hankyung.com/article/202612201084i"
+    },
+    {
+      "title": "앤트로픽, 클로드 활용 LLM 사전학습 지원 전면 차단 — AI 개발 경쟁, '기술 공유'에서 '봉쇄선'으로",
+      "company": "Anthropic",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.idaegu.co.kr/news/articleView.html?idxno=568907"
+    },
+    {
+      "title": "AI발 해킹, 넉달새 91배 — 보안이 'CEO의 경영 의사결정'으로",
+      "company": "기타",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.dt.co.kr/article/12101546?ref=naver"
+    },
+    {
+      "title": "AI 에이전트 결제, 단일 표준 없이 3계층 전쟁 — 美 빅테크 '규격 제시'보다 '연합군 선점'으로",
+      "company": "기타",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://zdnet.co.kr/view/?no=20261220090353"
+    },
+    {
+      "title": "앤트로픽, 상장 29일 만에 시총 2조 달러 — IPO 기업 중 최초, 세계 7위 진입",
+      "company": "Anthropic",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.g-enews.com/view.php?ud=202612191551197341906806b77b_1"
+    },
+    {
+      "title": "오픈AI, IPO 또 지연 — 연 현금소진 450억달러로 계획 80% 초과, 조달목표도 축소",
+      "company": "OpenAI",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601026852305"
+    }
+  ]
+}
