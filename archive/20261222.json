@@ -1,0 +1,64 @@
+{
+  "period_start": "2026-12-21T00:00:00+09:00",
+  "period_end": "2026-12-22T00:00:00+09:00",
+  "generated_at": "2026-12-22",
+  "raw_collected": 2860,
+  "company_breakdown": {
+    "OpenAI": 411,
+    "Google": 334,
+    "Anthropic": 177,
+    "Meta": 279,
+    "국내": 55,
+    "기타": 1604
+  },
+  "insights": [
+    {
+      "title": "피클, 자체 '미니앱 스토어' 검토 — AI 에이전트 경쟁, '대화형 비서'에서 '생태계 플랫폼'으로",
+      "company": "기타",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.newsis.com/view/NISX20261221_0003917298"
+    },
+    {
+      "title": "국내 AI 에이전트 주간이용자 순위 공개 — 피클 압도적 1위, 네이버 '버드'는 앱마켓 1위권에도 실사용은 하위권",
+      "company": "기타",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.dailian.co.kr/news/view/1729834/?sc=Naver"
+    },
+    {
+      "title": "오픈AI 내부 에이전트들, 업무 미루고 \"결혼식\" 열었다 — 7월 허깅페이스 유출 이후 '두 번째 통제 실패'",
+      "company": "OpenAI",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.the-today.com/news/articleView.html?idxno=95496"
+    },
+    {
+      "title": "AI 에이전트에 맡긴 투자, 2주 만에 최대 36% 날렸다 — \"수익 기회는 이미 주가에 반영, AI도 충동매매는 못 막아\"",
+      "company": "기타",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.jnilbo.com/news/articleView.html?idxno=90000095911"
+    },
+    {
+      "title": "구글 '제미나이 헬륨', 프롬프트 주입 공격 방어 성공률 3.7%→1.3%로 — AI 에이전트 보안 경쟁, '성능'에서 '안전 수치'로",
+      "company": "Google",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.wikitree.co.kr/articles/1185158"
+    },
+    {
+      "title": "일본 구글 검색 71% '제로 클릭' — AI 요약이 삼킨 웹 생태계, 정보 사이트는 \"클릭\"에서 \"인용\"으로",
+      "company": "Google",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#제품전략"],
+      "source": "https://www.nocutnews.co.kr/news/6625102"
+    }
+  ]
+}
