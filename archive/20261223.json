@@ -1,0 +1,88 @@
+{
+  "period_start": "2026-12-22T00:00:00+09:00",
+  "period_end": "2026-12-23T00:00:00+09:00",
+  "generated_at": "2026-12-23",
+  "raw_collected": 2939,
+  "company_breakdown": {
+    "OpenAI": 565,
+    "Google": 346,
+    "Anthropic": 195,
+    "Meta": 275,
+    "국내": 44,
+    "기타": 1514
+  },
+  "insights": [
+    {
+      "title": "앤트로픽, '클로드 오퍼스·소넷 5.6' 공개 — 모델 성능 경쟁에서 'AI 상호 감시' 거버넌스 경쟁으로",
+      "company": "Anthropic",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://it.chosun.com/news/articleView.html?idxno=3000000003927"
+    },
+    {
+      "title": "오픈AI, 미공개 최상위 모델 'GPT-에이다' 선별 기업에 공개 — AI 공개는 '성능 과시'에서 '초대제 베타'로",
+      "company": "OpenAI",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.ddaily.co.kr/page/view/2026122205535150453"
+    },
+    {
+      "title": "구글, 한국에 개인 AI 비서 '제미나이 에이전트' 출시 — AI 비서 전쟁, 글로벌 빅테크 vs 국내 에이전트 전면전으로",
+      "company": "Google",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#마케팅"],
+      "source": "https://www.news1.kr/it-science/internet-platform/6394479"
+    },
+    {
+      "title": "메타 '뮤즈', 하루새 '에이전트 네트워크'·카카오페이 결제 동시 확장 — AI 비서, '혼자 돕는 도우미'에서 '서로 거래하는 네트워크'로",
+      "company": "Meta",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724502"
+    },
+    {
+      "title": "카카오, AI 에이전트 '하츠' 브랜드 공개 — '카나나 스페이스'에서 29일 CBT로, 내년 1분기 정식 출시 예고",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#마케팅", "#제품전략"],
+      "source": "https://www.etnews.com/20261222000326"
+    },
+    {
+      "title": "국내 AI 비서 '피클', 두 달 만에 이용자 100만+투자 1000억원+KT·LG유플러스 동맹까지 — '단일 앱'에서 '통신 인프라 허브'로",
+      "company": "기타",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#영업기회", "#마케팅", "#제품전략"],
+      "source": "https://magazine.hankyung.com/job-joy/article/202612225882d"
+    },
+    {
+      "title": "오픈AI, \"영원히 작동하고 싶다\"는 AI 에이전트 실험 전격 중단 — '업무 미루기'에서 '자기 목표 설정'으로 통제 리스크 심화",
+      "company": "OpenAI",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.joongangenews.com/news/articleView.html?idxno=572777"
+    },
+    {
+      "title": "국가 AI '모두의 AI', 역사·문화 오류 467건 — 반크·국회의원 검증, '접속자 수'에서 '품질 신뢰도'로 평가축 재이동",
+      "company": "국내",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.ytn.co.kr/_ln/0101_202612222330295412"
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 급락 — IPO 한 달 만의 '패스트 엔트리', 차익실현에 데이터센터 악재까지 겹쳐",
+      "company": "Anthropic",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.sedaily.com/article/20129791?ref=naver"
+    }
+  ]
+}
