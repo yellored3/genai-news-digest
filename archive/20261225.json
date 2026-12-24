@@ -1,0 +1,72 @@
+{
+  "period_start": "2026-12-24T00:00:00+09:00",
+  "period_end": "2026-12-25T00:00:00+09:00",
+  "generated_at": "2026-12-25",
+  "raw_collected": 2957,
+  "company_breakdown": {
+    "OpenAI": 342,
+    "Google": 292,
+    "Anthropic": 175,
+    "Meta": 132,
+    "국내": 54,
+    "기타": 1962
+  },
+  "insights": [
+    {
+      "title": "한강 AI 인명구조 시스템 '풍덩' 시연 — 안전 인프라, '사후 수습'에서 '사전 감지'로",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=854951"
+    },
+    {
+      "title": "HDC랩스, 능동형 'AI 홈 에이전트' 상용화 — 주거 AI, '명령 대기'에서 '먼저 제안하는 AI'로",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.seoul.co.kr/news/economy/2026/12/24/20261224500232?wlog_tag3=naver"
+    },
+    {
+      "title": "네이버 '버드', 출시 8일 만에 구글플레이 1위 — 국내 AI비서 전쟁, '성능'에서 '설치 유인' 경쟁으로",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#마케팅", "#영업기회"],
+      "source": "https://www.news1.kr/it-science/internet-platform/6398055"
+    },
+    {
+      "title": "앤트로픽, AI 자율성 커지자 '클로드 헌법' 11개월 만에 개정 — 같은 주 과잉 안전장치로 수학자 \"연구 검열\" 반발도",
+      "company": "Anthropic",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.hellot.net/news/article.html?no=117402"
+    },
+    {
+      "title": "중국 오픈웨이트 AI 악용 해킹 급증 — 19곳 동시공격·25분 만에 기밀 탈취",
+      "company": "기타",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.etoday.co.kr/news/view/2665203"
+    },
+    {
+      "title": "일라이 릴리 AI 신약개발 플랫폼 '튠랩'에 동아ST 합류 — 국내 제약 AI 활용, '도입 검토'에서 '파이프라인 투입'으로",
+      "company": "국내",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.medigatenews.com/news/114595676"
+    },
+    {
+      "title": "'빅쇼트' 마이클 버리, 엔비디아 전량 매도하고 브로드컴 매수 — AI 반도체 베팅, '엔비디아 독주'에서 '대안 경쟁' 구도로",
+      "company": "기타",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.edaily.co.kr/News/Read?newsId=05641606645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    }
+  ]
+}
