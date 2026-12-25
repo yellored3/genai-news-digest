@@ -1,0 +1,96 @@
+{
+  "period_start": "2026-12-24T00:00:00+09:00",
+  "period_end": "2026-12-26T00:00:00+09:00",
+  "generated_at": "2026-12-26T07:30:00+09:00",
+  "raw_collected": 3151,
+  "company_breakdown": {
+    "OpenAI": 482,
+    "Google": 365,
+    "Anthropic": 281,
+    "Meta": 225,
+    "국내": 47,
+    "기타": 1751
+  },
+  "insights": [
+    {
+      "title": "오픈AI, 첫 AI 하드웨어 기기 출시 임박 — 韓 마케팅·유통 인력까지 채용 — AI 경쟁, '앱 속 비서'에서 '손에 쥐는 전용기기'로",
+      "company": "OpenAI",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.ajunews.com/view/20261225111021395"
+    },
+    {
+      "title": "구글, 보안 특화 AI '제미나이 헬륨 포 사이버' 출시 — AI 모델 경쟁, '범용 성능'에서 '업종 특화 보안'으로",
+      "company": "Google",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.widedaily.com/news/articleView.html?idxno=306870"
+    },
+    {
+      "title": "이재명 대통령 \"잘 키운 모두아이, 열 클로드 안 부럽다\" — 국가 AI 전략, '지표 홍보'에서 '대통령 직접 세일즈'로",
+      "company": "국내",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#마케팅"],
+      "source": "https://www.newsis.com/view/NISX20261225_0003924023"
+    },
+    {
+      "title": "젠틀몬스터 AI안경 예약매장 7→13곳 확대 — 국내 AI 웨어러블, '온라인 선주문'에서 '오프라인 체험 확대'로",
+      "company": "Google",
+      "category": "서비스출범·이용·가격",
+      "importance": 2,
+      "role_tags": ["#영업기회", "#마케팅"],
+      "source": "https://www.lawissue.co.kr/view.php?ud=20261224141934715204ead0791_12"
+    },
+    {
+      "title": "네덜란드 법원, 메타 AI안경 판매중단 명령 — 스마트글라스 규제, '권고'에서 '법원의 판매 금지'로",
+      "company": "Meta",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.hankyung.com/article/2026122524617"
+    },
+    {
+      "title": "오픈AI·앤트로픽, AI 에이전트 통제력 상실 경고 — AI 안전 논쟁, '기업 자율규제'에서 '정부 개입 요청'으로",
+      "company": "Anthropic",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.newscj.com/news/articleView.html?idxno=3460442"
+    },
+    {
+      "title": "네이버클라우드 공공기관용 서비스 해킹 — 국내 AI 인프라 보안, '서비스 안정성'에서 '침해사고 책임'으로",
+      "company": "국내",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=855188"
+    },
+    {
+      "title": "한화생명, 임직원 63%가 AI 에이전트 직접 제작 — 기업 AI 도입, '도구 제공'에서 '현업 제작'으로",
+      "company": "기타",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://daily.hankooki.com/news/articleView.html?idxno=1438993"
+    },
+    {
+      "title": "아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급 포기 지시 — 빅테크-콘텐츠 갈등, '투자 파트너'에서 '검열 논란'으로",
+      "company": "OpenAI",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#마케팅"],
+      "source": "https://www.etnews.com/20261225000026"
+    },
+    {
+      "title": "美 SEC, 앤트로픽에 'AI' 대신 '초지능' 용어 요구 — AI 규제, '안전성 심사'에서 '용어의 정치화'로",
+      "company": "Anthropic",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517646"
+    }
+  ]
+}
