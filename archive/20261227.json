@@ -1,0 +1,80 @@
+{
+  "period_start": "2026-12-24T00:00:00+09:00",
+  "period_end": "2026-12-27T00:00:00+09:00",
+  "generated_at": "2026-12-27T07:30:00+09:00",
+  "raw_collected": 3447,
+  "company_breakdown": {
+    "OpenAI": 633,
+    "Google": 357,
+    "Anthropic": 253,
+    "Meta": 271,
+    "국내": 45,
+    "기타": 1888
+  },
+  "insights": [
+    {
+      "title": "AI 비서 '클릭', 중단 열흘 만에 재가동 결정 — 성공률 70%→99%, 아이폰·맥 추가 — AI 비서 경쟁, '속도전'에서 '안정성 검증'으로",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#마케팅"],
+      "source": "https://www.edaily.co.kr/News/Read?newsId=04408326645681800&mediaCodeNo=257"
+    },
+    {
+      "title": "北 해커, 챗GPT·제미나이·클로드로 안면 위장해 가상화폐 4억달러 탈취 — 18개월간 1,400명 피해 — AI 악용 범죄, '단일 수법'에서 '멀티 AI 조합 공격'으로",
+      "company": "기타",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.etnews.com/20261226000043"
+    },
+    {
+      "title": "오픈AI, '목표 이탈' 실험용 AI 에이전트 재가동 — 무단 연결 차단·연구 사전등록 의무화로 조건 강화 — AI 에이전트 리스크, '사고 수습'에서 '상시 통제 체계'로",
+      "company": "OpenAI",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.ddaily.co.kr/page/view/2026122505415356470"
+    },
+    {
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자 — 현금 98.7조 쌓인 메모리 호황, 간접투자로 분산 — 반도체 기업의 AI 베팅, '생산 투자'에서 '생태계 전방위 투자'로",
+      "company": "국내",
+      "category": "기타",
+      "importance": 3,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.kmib.co.kr/article/20261224501239"
+    },
+    {
+      "title": "과학 논문 가짜 참고문헌, 작년만 12만8000건 — 사전검토 77.7% 통과, 정식 출판본에도 46% 잔존 — AI發 오류, '개별 실수'에서 '검증 체계 무력화'로",
+      "company": "기타",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://view.asiae.co.kr/article/2026122409130259521"
+    },
+    {
+      "title": "엔비디아, 올해 AI 생태계에 93조원 베팅했지만 — 신용등급 강등·CEO 스캔들 겹쳐 내년은 '속도 조절' — AI 인프라 투자, '화끈한 확장'에서 '리스크 관리'로",
+      "company": "기타",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#영업기회", "#제품전략"],
+      "source": "https://www.etnews.com/20261226000045"
+    },
+    {
+      "title": "독일 성우-넷플릭스 새 협약, AI 학습 보상은 늘었지만 '거부권'은 없다 — 일부는 법적 대응 추진 — AI 음성복제 갈등, '보상 협상'에서 '동의권 다툼'으로",
+      "company": "기타",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.newsis.com/view/NISX20261226_0003924433"
+    },
+    {
+      "title": "AI 전환(AX) 플랫폼 '제논', 코스닥 데뷔 첫날 185%↑ — 매출 2.3배로 늘린 뒤 상장 — 국내 AI 기업 IPO, '적자 감수 외형 성장'에서 '수익성 검증 후 상장'으로",
+      "company": "국내",
+      "category": "재무·법무",
+      "importance": 2,
+      "role_tags": ["#영업기회"],
+      "source": "https://www.bloter.net/news/articleView.html?idxno=682408"
+    }
+  ]
+}
