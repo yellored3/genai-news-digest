@@ -1,0 +1,80 @@
+{
+  "period_start": "2026-12-24T00:00:00+09:00",
+  "period_end": "2026-12-28T00:00:00+09:00",
+  "generated_at": "2026-12-28T07:30:00+09:00",
+  "raw_collected": 3403,
+  "company_breakdown": {
+    "OpenAI": 676,
+    "Google": 354,
+    "Anthropic": 250,
+    "Meta": 310,
+    "국내": 46,
+    "기타": 1767
+  },
+  "insights": [
+    {
+      "title": "BGF리테일 'CU', 챗GPT·클로드·카카오톡즈 연동 '포켓CU MCP' 공개 — AI 쇼핑 경쟁, '대화형 추천'에서 '재고·구매 연결'로",
+      "company": "기타",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.koreareport.co.kr/news/articleView.html?idxno=56439"
+    },
+    {
+      "title": "카카오, AI 비서 브랜드 '하츠' 공개 — 29일 비공개 테스트 돌입, 국내 AI 비서 전쟁 '멀티 브랜드 난립'에서 '단일 브랜드 정리'로",
+      "company": "국내",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.edaily.co.kr/News/Read?newsId=04831446645681800&mediaCodeNo=257"
+    },
+    {
+      "title": "오픈AI 'GPT-에이다', 반도체 설계까지 진출 — AI 모델 경쟁, '성능 과시'에서 '설계 자동화 대체'로",
+      "company": "OpenAI",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.newsis.com/view/NISX20261223_0003920759"
+    },
+    {
+      "title": "뮤즈·피클·버드, 국내 AI비서 구글·애플 앱마켓 1~3위 석권 — '모두의 AI'는 청와대 수석조차 \"성능 부족\" 인정",
+      "company": "기타",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": ["#마케팅", "#제품전략", "#영업기회"],
+      "source": "https://www.newsq.co.kr/news/articleView.html?idxno=501477"
+    },
+    {
+      "title": "아마존, 1년 넘게 막던 AI 쇼핑 빗장 풀고 오픈AI·메타와 연동 협상 — AI 쇼핑 주도권, '폐쇄 생태계 수성'에서 '외부 AI 연동'으로",
+      "company": "기타",
+      "category": "서비스출범·이용·가격",
+      "importance": 2,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725484"
+    },
+    {
+      "title": "메타 AI안경 판매금지, 네덜란드 넘어 한국·영국·독일로 확산 — AI 웨어러블 규제, '권고'에서 '각국 강제조치'로",
+      "company": "Meta",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": ["#제품전략", "#영업기회"],
+      "source": "https://www.wikitree.co.kr/articles/1186279"
+    },
+    {
+      "title": "중국 기업들, 美 앤트로픽에 '기술 봉쇄' 맞불 — 앤트로픽의 LLM 학습지원 차단에 오픈소스 진영 반격",
+      "company": "Anthropic",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": ["#제품전략"],
+      "source": "https://www.g-enews.com/view.php?ud=202612272153371172740eacf404_1"
+    },
+    {
+      "title": "SK하이닉스, 'HBM4E 8단' 세계 첫 양산 — AI 메모리 경쟁, '적층 수 경쟁'에서 '고객 맞춤 공급속도'로",
+      "company": "국내",
+      "category": "기타",
+      "importance": 2,
+      "role_tags": ["#영업기회", "#제품전략"],
+      "source": "https://www.etoday.co.kr/news/view/2665501"
+    }
+  ]
+}
