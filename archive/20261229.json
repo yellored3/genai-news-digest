@@ -1,0 +1,91 @@
+{
+  "period_start": "2026-12-28T00:00:00+09:00",
+  "period_end": "2026-12-29T00:00:00+09:00",
+  "generated_at": "2026-12-29T07:03:00+09:00",
+  "raw_collected": 2559,
+  "company_breakdown": {
+    "OpenAI": 407,
+    "Google": 350,
+    "Anthropic": 98,
+    "Meta": 154,
+    "국내": 31,
+    "기타": 1519
+  },
+  "insights": [
+    {
+      "title": "머스크, 미공개 '그록 4.8' 벤치마크 선공개 — AI 코딩 모델 경쟁, '정식 출시'에서 '검증 전 선제 홍보전'으로",
+      "company": "기타",
+      "category": "출시·공개",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략"
+      ],
+      "source": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725698"
+    },
+    {
+      "title": "메멘토AI, '클릭AI'로 사명 변경 후 서비스 재개 — 모바일 유즈 AI 에이전트, '속도전'에서 '안정성 재검증 후 재출시'로",
+      "company": "기타",
+      "category": "출시·공개",
+      "importance": 2,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.aitimes.com/news/articleView.html?idxno=218933"
+    },
+    {
+      "title": "국내 AI 비서 주간이용자 '피클' 314만 1위 수성 — 경쟁 축, '단일 앱 독주'에서 '메타·SKT·네이버 동시 추격전'으로",
+      "company": "기타",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": [
+        "#마케팅",
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.news1.kr/it-science/internet-platform/6400132"
+    },
+    {
+      "title": "구글·오픈AI, 새해 AI API 요금 일제히 인상 — 가격 경쟁, '출시 할인전'에서 '할인 종료 후 본가격 전환'으로",
+      "company": "OpenAI",
+      "category": "서비스출범·이용·가격",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://zdnet.co.kr/view/?no=20261228103637"
+    },
+    {
+      "title": "'AI 대부' 힌턴 \"내년 체르노빌급 AI 재앙 가능성\" — 안전 논쟁, '추상적 경고'에서 '오픈AI 통제 실패 사례 기반 경고'로",
+      "company": "OpenAI",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략"
+      ],
+      "source": "https://www.khan.co.kr/article/202612282027025"
+    },
+    {
+      "title": "개인정보위, 에이전틱 AI 개인정보 안내서 발간 — 책임 소재, '이용자 동의'에서 '사업자 관리·통제 책임'으로",
+      "company": "기타",
+      "category": "안전·보안",
+      "importance": 3,
+      "role_tags": [
+        "#제품전략",
+        "#영업기회"
+      ],
+      "source": "https://www.jemin.com/news/articleView.html?idxno=855704"
+    },
+    {
+      "title": "서울대 교수, \"클로드 안 쓰겠다\" 선언 — AI 연구 신뢰, '편리한 도구'에서 '아이디어 유출 의심 대상'으로",
+      "company": "Anthropic",
+      "category": "안전·보안",
+      "importance": 2,
+      "role_tags": [
+        "#제품전략"
+      ],
+      "source": "https://www.edaily.co.kr/News/Read?newsId=04569046645683112&mediaCodeNo=257"
+    }
+  ]
+}
