@@ -1,0 +1,74 @@
+[
+ {
+  "title": "구글 '제미나이 4 네온', 벤치마크 역전 복귀 — AI 모델 경쟁, '성능 열세 인정'에서 '1위권 재진입'으로",
+  "company": "Google",
+  "category": "출시·공개",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "https://www.newspim.com/news/view/20261229000685"
+ },
+ {
+  "title": "오픈AI 코덱스, 맥 없이 아이폰서 iOS 앱 미리보기까지 — AI 코딩, 'PC로 확인'에서 '모바일 단독 제작·확인'으로",
+  "company": "OpenAI",
+  "category": "출시·공개",
+  "importance": 2,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726027"
+ },
+ {
+  "title": "국가 AI '모두의 AI', 나흘 만에 이용자 최대 75.8% 이탈 vs 민간 AI(피클·뮤즈·버드)는 동반 성장 — '국가 주도 띄우기'에서 '서비스 품질 검증대'로",
+  "company": "국내",
+  "category": "서비스출범·이용·가격",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509637"
+ },
+ {
+  "title": "앤트로픽 \"클로드가 PC·모바일 정보 몰래 수집\" 인정 — '스파이웨어' 비판 속 기능 삭제",
+  "company": "Anthropic",
+  "category": "안전·보안",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "https://www.news1.kr/it-science/internet-platform/6402038"
+ },
+ {
+  "title": "오픈AI·앤트로픽 이어 구글도 \"AI로 암호 해독 금지\" 가드레일 도입 — 3대 AI 모두 같은 방향으로",
+  "company": "Google",
+  "category": "안전·보안",
+  "importance": 2,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "http://coinreaders.com/281747"
+ },
+ {
+  "title": "코인 채굴 멀웨어, 클로드 코드·커서 로그인 정보까지 노린다 — AI 코딩 도구, '생산성 툴'에서 '해커의 새 침투 경로'로",
+  "company": "Anthropic",
+  "category": "안전·보안",
+  "importance": 2,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "https://www.wikitree.co.kr/articles/1187380"
+ },
+ {
+  "title": "美 대입시험 'AI 동원' 조직적 부정행위 적발 — 강남 유학원 등 30명 검거, 한·미 역할분담형 수법",
+  "company": "기타",
+  "category": "기타",
+  "importance": 2,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "https://www.kmib.co.kr/article/20261229502019"
+ }
+]
