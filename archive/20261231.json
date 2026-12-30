@@ -1,0 +1,68 @@
+[
+ {
+  "title": "카카오 AI비서 '하츠', 비공개 베타 시작 — 카톡 AI 경쟁, '브랜드 공개'에서 '5천만 이용자 기반 실사용 단계'로",
+  "company": "국내",
+  "category": "출시·공개",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략",
+   "#마케팅",
+   "#영업기회"
+  ],
+  "source": "https://www.fnnews.com/news/202612301808140790"
+ },
+ {
+  "title": "안랩, 로봇 전용 보안 솔루션 'EPS for ROS' 출시 — 사이버보안 경쟁, '서버·PC 지키기'에서 '로봇 지키기'로",
+  "company": "국내",
+  "category": "출시·공개",
+  "importance": 2,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "https://www.dailysecu.com/news/articleView.html?idxno=210600"
+ },
+ {
+  "title": "금융위, AI 에이전트 이체·결제 실증 추진 — 금융 자동화, '사람이 누르는 결제'에서 'AI가 대신하는 결제'로",
+  "company": "국내",
+  "category": "서비스출범·이용·가격",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "https://www.fnnews.com/news/202612301410184192"
+ },
+ {
+  "title": "구글 '제미나이 4' 코드 해킹 유출, 수사 착수 — AI 보안 위협, '외부 공격 방어'에서 '개발 환경 자체 침해'로",
+  "company": "Google",
+  "category": "안전·보안",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "https://www.dailysecu.com/news/articleView.html?idxno=210605"
+ },
+ {
+  "title": "정부, 공공기관 AI 비서 전화상담 긴급 가이드라인 발표 — AI 에이전트 민원, '상담사 재량'에서 '명문화된 종료 기준'으로",
+  "company": "국내",
+  "category": "안전·보안",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726225"
+ },
+ {
+  "title": "'모두의 AI' 개발에 '클로드 코드' 썼나 — 국가 AI 신뢰, '자국 모델 홍보'에서 '개발 과정 투명성 검증'으로",
+  "company": "국내",
+  "category": "기타",
+  "importance": 2,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "https://www.techm.kr/news/articleView.html?idxno=158783"
+ }
+]
