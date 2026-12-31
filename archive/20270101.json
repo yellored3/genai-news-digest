@@ -1,0 +1,76 @@
+[
+ {
+  "title": "네이버 AI 에이전트 '버드', 소상공인 매장관리까지 — AI 비서 경쟁, '정보 검색'에서 '매장 운영 대행'으로",
+  "company": "국내",
+  "category": "출시·공개",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "https://sateconomy.co.kr/news/view/1065575614893159"
+ },
+ {
+  "title": "LG전자, CES 2027서 AI 통합 전장솔루션 '온스파이어' 공개 — 차량 AI 경쟁, '개별 기능 탑재'에서 '멀티 에이전트 통합 제어'로",
+  "company": "기타",
+  "category": "출시·공개",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략",
+   "#영업기회"
+  ],
+  "source": "https://www.itdaily.kr/news/articleView.html?idxno=244073"
+ },
+ {
+  "title": "비고스, 공공기관 특화 생성형 AI '참AI' 1월 1일 출시 — 공공 AX 시장, '단일모델 도입'에서 '모델 자동 선택형 플랫폼'으로",
+  "company": "국내",
+  "category": "출시·공개",
+  "importance": 2,
+  "role_tags": [
+   "#영업기회",
+   "#제품전략"
+  ],
+  "source": "https://www.etnews.com/20261231000085"
+ },
+ {
+  "title": "요기요, AI비서 '피클'과 주문·결제 연동 추진 — 배달 AI 경쟁, '검색·추천'에서 '대화형 주문·결제'로",
+  "company": "OpenAI",
+  "category": "서비스출범·이용·가격",
+  "importance": 3,
+  "role_tags": [
+   "#영업기회",
+   "#제품전략"
+  ],
+  "source": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150145.html"
+ },
+ {
+  "title": "KT '모두의 AI' 디바이스 '이음큐브', 출시 16일 만에 KTX 예매 기능 추가 — 국가 AI 서비스, '기본 대화'에서 '생활밀착 기능 확장'으로",
+  "company": "국내",
+  "category": "서비스출범·이용·가격",
+  "importance": 2,
+  "role_tags": [
+   "#영업기회"
+  ],
+  "source": "https://www.g-enews.com/view.php?ud=2026123114392129473d7a510102_1"
+ },
+ {
+  "title": "구글 vs 앤트로픽, 같은 시기 해킹 표적 — 하나는 뚫리고 하나는 막았다 — AI 보안 경쟁, '외부 공격 방어'에서 '내부 접근통제·보안인력 재배치'로",
+  "company": "Google",
+  "category": "안전·보안",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "https://www.sedaily.com/article/20133255?ref=naver"
+ },
+ {
+  "title": "머스크의 '그록', 1년 넘게 '클로드' 몰래 학습 의혹 — AI 지재권 분쟁, '경쟁'에서 '증류(distillation) 공방'으로",
+  "company": "Anthropic",
+  "category": "안전·보안",
+  "importance": 3,
+  "role_tags": [
+   "#제품전략"
+  ],
+  "source": "https://www.segye.com/newsView/20261231510553?OutUrl=naver"
+ }
+]
