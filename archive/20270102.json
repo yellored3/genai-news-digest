@@ -1,0 +1,42 @@
+[
+ {
+  "title": "머스크의 '그록 5' 베타 공개, AAII 세계 4위로 구글 추월 — AI 모델 경쟁, '추격자'에서 '상위권 진입'으로",
+  "company": "기타",
+  "category": "출시·공개",
+  "importance": 3,
+  "role_tags": ["#제품전략"],
+  "source": "https://www.edaily.co.kr/News/Read?newsId=01882726648593456&mediaCodeNo=257"
+ },
+ {
+  "title": "앤트로픽, 클로드 개인정보 논란에 공식 사과 — 2년간 대화제목 외부유출 확인, 협력사 전수조사 착수",
+  "company": "Anthropic",
+  "category": "안전·보안",
+  "importance": 3,
+  "role_tags": ["#제품전략", "#영업기회"],
+  "source": "https://www.jemin.com/news/articleView.html?idxno=856788"
+ },
+ {
+  "title": "앤트로픽, 새해 보안인력 재배치 확대 — \"막아낸 것도 운\" — AI 보안 경쟁, '외부 방어'에서 '조직 전면 재편'으로",
+  "company": "Anthropic",
+  "category": "안전·보안",
+  "importance": 2,
+  "role_tags": ["#제품전략"],
+  "source": "https://www.wikitree.co.kr/articles/1188181"
+ },
+ {
+  "title": "과기정통부 \"올해 '프론티어 AI' 개발 착수\" — 국가 AI 전략, '인프라 구축'에서 '해외 선두 모델 추격'으로",
+  "company": "국내",
+  "category": "기타",
+  "importance": 2,
+  "role_tags": ["#영업기회"],
+  "source": "https://www.betanews.net/article/view/beta202701010047"
+ },
+ {
+  "title": "'AI 커닝' 세무사 수석합격자, 공범 수사로 새 국면 — 여자친구 입건·주거지 압수수색",
+  "company": "기타",
+  "category": "기타",
+  "importance": 2,
+  "role_tags": ["#제품전략"],
+  "source": "https://www.wikitree.co.kr/articles/1188312"
+ }
+]
